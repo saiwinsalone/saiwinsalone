@@ -5,4 +5,4 @@
 
 ![Skills](https://skillicons.dev/icons?i=ts,react,node,python,docker&theme=dark)
 
-![Snake animation](https://raw.githubusercontent.com/YOUR_USERNAME/saiwinsalone/output/github-snake.svg)
+![Snake animation](https://raw.githubusercontent.com/saiwinsalone/saiwinsalone/output/github-snake.svg)
