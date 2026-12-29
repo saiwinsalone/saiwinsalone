@@ -4,3 +4,5 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Developer;Open+Source+Enthusiast&center=true&width=500&height=50)](https://git.io/typing-svg)
 
 ![Skills](https://skillicons.dev/icons?i=ts,react,node,python,docker&theme=dark)
+
+![Snake animation](https://raw.githubusercontent.com/YOUR_USERNAME/saiwinsalone/output/github-snake.svg)
